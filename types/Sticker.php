@@ -25,6 +25,8 @@ class Sticker extends Type
 
     private $_thumb;
 
+    private $is_video;
+
     /**
      * 
      */
