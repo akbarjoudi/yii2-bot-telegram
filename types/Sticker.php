@@ -20,10 +20,17 @@ class Sticker extends Type
     public $file_id;
 
     public $file_unique_id;
-    
+
     public $file_size;
 
     private $_thumb;
+
+    public $is_video;
+
+    public $type;
+
+    public $thumbnail;
+
 
     /**
      * 

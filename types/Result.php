@@ -67,6 +67,7 @@ class Result extends Type
    public $reply_to_message;
    
    public $is_topic_message;
+   public $sender_tag;
 
    /**
     * 
